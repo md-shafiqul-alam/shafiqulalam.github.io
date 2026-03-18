@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Projects — MD. Shafiqul Alam</title><link rel="stylesheet" href="shared.css"/>
+<style>
+.project-full{border:1px solid var(--border);background:var(--surface);margin-bottom:3rem;overflow:hidden;transition:border-color .3s}
+.project-full:hover{border-color:rgba(74,222,128,.35)}
+.pf-header{padding:2.5rem 3rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.pf-meta{flex:1}
+.pf-num{font-family:'JetBrains Mono',monospace;font-size:.57rem;letter-spacing:.2em;color:rgba(74,222,128,.5);margin-bottom:.5rem}
+.pf-title{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--white);line-height:1.2;margin-bottom:.5rem}
+.pf-org{font-size:.82rem;color:var(--green-dim);margin-bottom:.3rem}
+.pf-date{font-family:'JetBrains Mono',monospace;font-size:.57rem;letter-spacing:.15em;color:var(--gray2)}
+.pf-badge{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;padding:.35rem .9rem;border:1px solid;white-space:nowrap;align-self:flex-start}
+.badge-active{color:var(--green);border-color:rgba(74,222,128,.35)}
+.badge-done{color:var(--gray2);border-color:var(--border2)}
+.pf-body{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;border-bottom:1px solid var(--border)}
+.pf-col{padding:2rem 2.5rem;border-right:1px solid var(--border)}
+.pf-col:last-child{border-right:none}
+.pf-col-title{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin-bottom:1rem}
+.pf-col-text{font-size:.83rem;color:var(--gray);line-height:1.8}
+.pf-bullets{list-style:none;padding:0}
+.pf-bullets li{font-size:.82rem;color:var(--gray);padding:.28rem 0 .28rem 1.1rem;position:relative;line-height:1.6}
+.pf-bullets li::before{content:'→';position:absolute;left:0;color:var(--green);font-size:.65rem}
+.pf-footer{padding:1.5rem 3rem;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.impact-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:1rem}
+.impact-cell{background:var(--black);padding:1.5rem 2rem}
+.impact-n{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--green)}
+.impact-l{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gray2);margin-top:.2rem}
+@media(max-width:900px){.pf-body{grid-template-columns:1fr}.pf-col{border-right:none;border-bottom:1px solid var(--border)}.pf-header{flex-direction:column}.impact-row{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<nav class="navbar"><a class="nav-brand" href="index.html"><span class="brand-initials">MSA</span><span class="brand-sep"></span><span class="brand-name">MD. Shafiqul Alam</span></a><ul class="nav-menu"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About</a></li><li><a href="research.html" class="nav-link">Research</a></li><li><a href="projects.html" class="nav-link active">Projects</a></li><li><a href="publications.html" class="nav-link">Publications</a></li><li><a href="talks.html" class="nav-link">Talks</a></li><li><a href="awards.html" class="nav-link">Awards</a></li><li><a href="tools.html" class="nav-link">Tools</a></li><li><a href="cv.html" class="nav-link">CV &amp; Docs</a></li><li><a href="gallery.html" class="nav-link">Gallery</a></li><li><a href="contact.html" class="nav-link nav-cta">Contact</a></li></ul><button class="nav-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></button></nav>
+<div class="mobile-menu"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="research.html" class="nav-link">Research</a><a href="projects.html" class="nav-link">Projects</a><a href="publications.html" class="nav-link">Publications</a><a href="talks.html" class="nav-link">Talks</a><a href="awards.html" class="nav-link">Awards</a><a href="tools.html" class="nav-link">Tools</a><a href="cv.html" class="nav-link">CV &amp; Docs</a><a href="gallery.html" class="nav-link">Gallery</a><a href="contact.html" class="nav-link">Contact</a></div>
+
+<section class="page-hero"><div class="ph-tag">03 / Projects</div><h1 class="ph-h1">Projects &amp;<br/><em>Case Studies</em></h1><p class="ph-sub">Deep-dives into the problem, methodology, tools, and impact of each research project — for supervisors and collaborators evaluating my work.</p></section>
+
+<section class="sec">
+<!-- PROJECT 1 -->
+<div class="project-full reveal">
+  <div class="pf-header">
+    <div class="pf-meta">
+      <div class="pf-num">Project 01</div>
+      <div class="pf-title">Development of Single-Cross Maize Hybrids for Higher Yield</div>
+      <div class="pf-org">Dept. of Genetics &amp; Plant Breeding · Gazipur Agricultural University</div>
+      <div class="pf-date">Oct 2022 – Present</div>
+    </div>
+    <span class="pf-badge badge-active">● Active</span>
+  </div>
+  <div class="pf-body">
+    <div class="pf-col">
+      <div class="pf-col-title">🎯 Problem Statement</div>
+      <p class="pf-col-text">Bangladesh faces persistent yield gaps in maize production due to lack of locally-adapted, genetically superior single-cross hybrids. Imported varieties often underperform in local agroecological conditions. This project aims to identify locally-bred hybrids with superior yield, stability, and combining ability.</p>
+    </div>
+    <div class="pf-col">
+      <div class="pf-col-title">🔬 Methodology</div>
+      <ul class="pf-bullets">
+        <li>Designed 6×6 full diallel mating scheme (Griffing's Method II)</li>
+        <li>Randomized Complete Block Design (RCBD) across 3 environments</li>
+        <li>Estimated GCA &amp; SCA effects for yield and yield components</li>
+        <li>Calculated narrow-sense &amp; broad-sense heritability</li>
+        <li>Performed G×E interaction and stability analysis</li>
+        <li>Generated phenotypic datasets for genomic prediction models</li>
+      </ul>
+    </div>
+    <div class="pf-col">
+      <div class="pf-col-title">📈 Impact &amp; Outcomes</div>
+      <ul class="pf-bullets">
+        <li>Identified 3 superior single-cross combinations with high GCA</li>
+        <li>Contributed to peer-reviewed publication (ABA, 2025)</li>
+        <li>Multi-environment data across Gazipur, Munshiganj &amp; Sherpur</li>
+        <li>Dataset ready for genomic prediction model integration</li>
+        <li>Findings applicable to national hybrid seed development programme</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pf-footer"><span class="chip">RCBD</span><span class="chip">Diallel 6×6</span><span class="chip">GCA/SCA</span><span class="chip">Heritability</span><span class="chip">G×E Analysis</span><span class="chip">SPSS</span><span class="chip">Multi-Location</span><a href="publications.html" class="btn btn-outline btn-sm" style="margin-left:auto">View Publication →</a></div>
+</div>
+
+<!-- PROJECT 2 -->
+<div class="project-full reveal">
+  <div class="pf-header">
+    <div class="pf-meta">
+      <div class="pf-num">Project 02</div>
+      <div class="pf-title">MAGIC-Derived Lines for Stress Tolerance &amp; Yield — On-Station &amp; Farmers' Fields</div>
+      <div class="pf-org">Dept. of Genetics &amp; Plant Breeding · Gazipur Agricultural University</div>
+      <div class="pf-date">Oct 2022 – Jun 2023</div>
+    </div>
+    <span class="pf-badge badge-done">Completed</span>
+  </div>
+  <div class="pf-body">
+    <div class="pf-col">
+      <div class="pf-col-title">🎯 Problem Statement</div>
+      <p class="pf-col-text">MAGIC (Multi-parent Advanced Generation Inter-Cross) populations offer genetic diversity for selecting stress-tolerant lines. The challenge was evaluating which derived lines show stable performance under both research station and real farmer field conditions across different agroecological zones.</p>
+    </div>
+    <div class="pf-col">
+      <div class="pf-col-title">🔬 Methodology</div>
+      <ul class="pf-bullets">
+        <li>Multi-location field trials — Gazipur, Munshiganj, Narayanganj</li>
+        <li>On-station + farmers' field evaluation (participatory approach)</li>
+        <li>Variance partitioning — genotype, environment, G×E components</li>
+        <li>Combining ability analysis for key stress-tolerance traits</li>
+        <li>Stability analysis across agroecological zones</li>
+      </ul>
+    </div>
+    <div class="pf-col">
+      <div class="pf-col-title">📈 Impact &amp; Outcomes</div>
+      <ul class="pf-bullets">
+        <li>Selected elite inbred lines for next-generation breeding programme</li>
+        <li>Identified genotypes with broad adaptation across 3 zones</li>
+        <li>Farmer-participatory evaluation data incorporated into selection</li>
+        <li>Provided genetic parameter baseline for future MAGIC studies</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pf-footer"><span class="chip">Multi-Location</span><span class="chip">MAGIC Population</span><span class="chip">Variance Partitioning</span><span class="chip">Combining Ability</span><span class="chip">Farmer Evaluation</span><span class="chip">ANOVA</span></div>
+</div>
+
+<!-- PROJECT 3 -->
+<div class="project-full reveal">
+  <div class="pf-header">
+    <div class="pf-meta">
+      <div class="pf-num">Project 03</div>
+      <div class="pf-title">4IR Technology Adoption &amp; Agricultural Productivity Enhancement</div>
+      <div class="pf-org">National Productivity Organization · Ministry of Industries, Bangladesh</div>
+      <div class="pf-date">Nov 2025 – Present</div>
+    </div>
+    <span class="pf-badge badge-active">● Active</span>
+  </div>
+  <div class="pf-body">
+    <div class="pf-col">
+      <div class="pf-col-title">🎯 Problem Statement</div>
+      <p class="pf-col-text">Bangladesh's agricultural sector needs to assess the real productivity impact of adopting Fourth Industrial Revolution (4IR) technologies — IoT, AI, automation, data analytics — across selected industries. This national-level study quantifies those impacts.</p>
+    </div>
+    <div class="pf-col">
+      <div class="pf-col-title">🔬 Methodology</div>
+      <ul class="pf-bullets">
+        <li>Large-scale dataset analysis across multiple industries</li>
+        <li>Statistical modelling of technology adoption vs. productivity metrics</li>
+        <li>Policy research framework development</li>
+        <li>Comparative analysis across pre/post 4IR adoption benchmarks</li>
+      </ul>
+    </div>
+    <div class="pf-col">
+      <div class="pf-col-title">📈 Expected Impact</div>
+      <ul class="pf-bullets">
+        <li>National policy recommendations for 4IR adoption in agriculture</li>
+        <li>Productivity benchmarking data for Bangladesh Ministry of Industries</li>
+        <li>Skills development in large-scale statistical data handling</li>
+        <li>Cross-sector analytical methodology transferable to academic research</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pf-footer"><span class="chip">4IR Technologies</span><span class="chip">Productivity Analysis</span><span class="chip">Policy Research</span><span class="chip">Statistical Modelling</span><span class="chip">Large Datasets</span></div>
+</div>
+
+<!-- IMPACT NUMBERS -->
+<div class="impact-row reveal">
+  <div class="impact-cell"><div class="impact-n">3</div><div class="impact-l">Research Projects</div></div>
+  <div class="impact-cell"><div class="impact-n">6</div><div class="impact-l">Field Locations</div></div>
+  <div class="impact-cell"><div class="impact-n">36</div><div class="impact-l">Hybrid Combinations (6×6)</div></div>
+  <div class="impact-cell"><div class="impact-n">1</div><div class="impact-l">Peer-Reviewed Publication</div></div>
+</div>
+</section>
+<footer class="footer"><div class="footer-grid"><div><div class="footer-brand-name">MD. Shafiqul Alam</div><div class="footer-brand-role">Agricultural Geneticist · GAU</div></div><div><div class="footer-col-title">Pages</div><div class="footer-links"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="awards.html">Awards</a></div></div><div><div class="footer-col-title">More</div><div class="footer-links"><a href="tools.html">Tools</a><a href="talks.html">Talks</a><a href="gallery.html">Gallery</a></div></div><div><div class="footer-col-title">Contact</div><div class="footer-links"><a href="mailto:mdshafiqulalam9111@gmail.com">Email</a><a href="contact.html">Contact Page</a></div></div></div><div class="footer-bottom"><span class="footer-copy">© 2025 MD. Shafiqul Alam</span><span class="footer-status">● Seeking PhD / MSc 2025–26</span></div></footer>
+<script src="shared.js"></script></body></html>

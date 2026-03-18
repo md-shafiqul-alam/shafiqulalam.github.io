@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>CV & Documents — MD. Shafiqul Alam</title><link rel="stylesheet" href="shared.css"/>
+<style>
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:4rem}
+.doc-card{border:1px solid var(--border);background:var(--surface);padding:2.5rem;display:flex;flex-direction:column;gap:1rem;transition:border-color .3s,transform .3s;position:relative;overflow:hidden}
+.doc-card:hover{border-color:rgba(74,222,128,.4);transform:translateY(-2px)}
+.doc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--green);transform:scaleX(0);transition:transform .3s}
+.doc-card:hover::before{transform:scaleX(1)}
+.doc-icon{font-size:2.5rem}
+.doc-type{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+.doc-name{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--white)}
+.doc-desc{font-size:.78rem;color:var(--gray);line-height:1.7;flex:1}
+.doc-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.upload-zone-full{border:1px dashed var(--border2);padding:4rem 3rem;text-align:center;cursor:pointer;transition:all .3s;background:var(--surface);margin-bottom:3rem}
+.upload-zone-full:hover{border-color:var(--green);background:rgba(74,222,128,.02)}
+.uzf-icon{font-size:3rem;margin-bottom:1rem;display:block}
+.uzf-title{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--white);margin-bottom:.5rem}
+.uzf-sub{font-size:.82rem;color:var(--gray);margin-bottom:.3rem}
+.uzf-types{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.15em;color:var(--gray2);text-transform:uppercase}
+.uploaded-docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;margin-top:2rem}
+.ud-item{border:1px solid rgba(74,222,128,.25);background:rgba(74,222,128,.03);padding:1.2rem 1.5rem;display:flex;align-items:center;gap:.8rem}
+.ud-icon{font-size:1.4rem;flex-shrink:0}
+.ud-info{flex:1;min-width:0}
+.ud-name{font-size:.78rem;color:var(--white);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ud-size{font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.1em;color:var(--gray2);margin-top:.15rem}
+.ud-del{background:none;border:none;color:var(--gray2);cursor:pointer;font-size:.85rem;flex-shrink:0;transition:color .2s}
+.ud-del:hover{color:#ef4444}
+.edu-cards{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:4rem}
+.edu-c{border:1px solid var(--border);background:var(--surface);padding:2rem;transition:border-color .3s}
+.edu-c:hover{border-color:rgba(74,222,128,.4)}
+.edu-degree{font-family:'JetBrains Mono',monospace;font-size:.57rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin-bottom:.5rem}
+.edu-h{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--white);margin-bottom:.3rem}
+.edu-inst{font-size:.82rem;color:var(--green-dim);margin-bottom:.3rem}
+.edu-gpa{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.12em;color:var(--green);border:1px solid rgba(74,222,128,.3);padding:.25rem .7rem;margin-top:.5rem}
+.ref-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.ref-card{border:1px solid var(--border);background:var(--surface);padding:2rem;transition:border-color .3s}
+.ref-card:hover{border-color:rgba(74,222,128,.4)}
+.ref-name{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:.3rem}
+.ref-role{font-size:.78rem;color:var(--green-dim);margin-bottom:.8rem;line-height:1.5}
+.ref-contact{font-size:.78rem;color:var(--gray);line-height:1.8}
+.ref-contact a{color:var(--green-dim);text-decoration:none}
+@media(max-width:900px){.doc-grid{grid-template-columns:1fr 1fr}.edu-cards{grid-template-columns:1fr}.ref-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.doc-grid{grid-template-columns:1fr}}
+</style></head><body>
+<nav class="navbar"><a class="nav-brand" href="index.html"><span class="brand-initials">MSA</span><span class="brand-sep"></span><span class="brand-name">MD. Shafiqul Alam</span></a><ul class="nav-menu"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About</a></li><li><a href="research.html" class="nav-link">Research</a></li><li><a href="projects.html" class="nav-link">Projects</a></li><li><a href="publications.html" class="nav-link">Publications</a></li><li><a href="talks.html" class="nav-link">Talks</a></li><li><a href="awards.html" class="nav-link">Awards</a></li><li><a href="tools.html" class="nav-link">Tools</a></li><li><a href="cv.html" class="nav-link active">CV &amp; Docs</a></li><li><a href="gallery.html" class="nav-link">Gallery</a></li><li><a href="contact.html" class="nav-link nav-cta">Contact</a></li></ul><button class="nav-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></button></nav>
+<div class="mobile-menu"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="research.html" class="nav-link">Research</a><a href="projects.html" class="nav-link">Projects</a><a href="publications.html" class="nav-link">Publications</a><a href="talks.html" class="nav-link">Talks</a><a href="awards.html" class="nav-link">Awards</a><a href="tools.html" class="nav-link">Tools</a><a href="cv.html" class="nav-link">CV &amp; Docs</a><a href="gallery.html" class="nav-link">Gallery</a><a href="contact.html" class="nav-link">Contact</a></div>
+<section class="page-hero"><div class="ph-tag">08 / CV &amp; Docs</div><h1 class="ph-h1">CV &amp;<br/><em>Documents</em></h1><p class="ph-sub">Download my full CV, academic documents, and certificates. Upload your files below to add them to your site.</p></section>
+<section class="sec">
+<div class="sec-header reveal"><span class="sec-tag">// quick access</span><h2 class="sec-title">Key <em>Documents</em></h2><div class="sec-rule"></div></div>
+<div class="doc-grid">
+  <div class="doc-card reveal"><div class="doc-icon">📄</div><div class="doc-type">Curriculum Vitae</div><div class="doc-name">Full Academic CV</div><div class="doc-desc">Complete academic CV including education, research experience, publications, awards, certifications, and references.</div><div class="doc-actions"><button class="btn btn-primary btn-sm" onclick="document.getElementById('cvUpload').click()">+ Upload CV PDF</button><input type="file" id="cvUpload" accept=".pdf" style="display:none" onchange="handleDocUpload(event,'cv-slot')"/></div><div id="cv-slot"></div></div>
+  <div class="doc-card reveal reveal-delay-1"><div class="doc-icon">🔬</div><div class="doc-type">Journal Article</div><div class="doc-name">Diallel Analysis Publication</div><div class="doc-desc">Annals of Bangladesh Agriculture, Vol. 28(2), 2025. Genetic analysis of maize genotypes using 6×6 diallel mapping population.</div><div class="doc-actions"><a href="https://doi.org/10.3329/aba.v28i2.77881" target="_blank" class="btn btn-outline btn-sm">View Online ↗</a><button class="btn btn-ghost btn-sm" onclick="document.getElementById('pubUpload').click()">+ Upload PDF</button><input type="file" id="pubUpload" accept=".pdf" style="display:none" onchange="handleDocUpload(event,'pub-slot')"/></div><div id="pub-slot"></div></div>
+  <div class="doc-card reveal reveal-delay-2"><div class="doc-icon">🎓</div><div class="doc-type">Academic Transcript</div><div class="doc-name">B.Sc. Agriculture Transcript</div><div class="doc-desc">Official academic transcript from Gazipur Agricultural University. CGPA: 3.73/4.00 — Top 12% of graduating class.</div><div class="doc-actions"><button class="btn btn-primary btn-sm" onclick="document.getElementById('transcriptUpload').click()">+ Upload Transcript</button><input type="file" id="transcriptUpload" accept=".pdf,.jpg,.jpeg,.png" style="display:none" onchange="handleDocUpload(event,'transcript-slot')"/></div><div id="transcript-slot"></div></div>
+  <div class="doc-card reveal"><div class="doc-icon">🌐</div><div class="doc-type">English Proficiency</div><div class="doc-name">IELTS Score Report</div><div class="doc-desc">IELTS Academic — Overall Band 7.5 (No individual band below 6.5). Issued by British Council / IDP.</div><div class="doc-actions"><button class="btn btn-primary btn-sm" onclick="document.getElementById('ieltsUpload').click()">+ Upload IELTS Report</button><input type="file" id="ieltsUpload" accept=".pdf,.jpg,.jpeg,.png" style="display:none" onchange="handleDocUpload(event,'ielts-slot')"/></div><div id="ielts-slot"></div></div>
+  <div class="doc-card reveal reveal-delay-1"><div class="doc-icon">📜</div><div class="doc-type">Certificates</div><div class="doc-name">Professional Certificates</div><div class="doc-desc">CABI Academy and FAO e-Learning certificates: Bioprotection, Crop Nutrition, Soil Management, Phytosanitary, and more.</div><div class="doc-actions"><a href="awards.html" class="btn btn-outline btn-sm">View All →</a></div></div>
+  <div class="doc-card reveal reveal-delay-2"><div class="doc-icon">📁</div><div class="doc-type">Other Documents</div><div class="doc-name">Additional Files</div><div class="doc-desc">Upload any other documents — research proposals, reference letters, training certificates, or field reports.</div><div class="doc-actions"><button class="btn btn-ghost btn-sm" onclick="document.getElementById('extraUpload').click()">+ Upload Files</button><input type="file" id="extraUpload" accept=".pdf,.jpg,.jpeg,.png,.docx" multiple style="display:none" onchange="handleDocUpload(event,'extra-slot',true)"/></div><div id="extra-slot"></div></div>
+</div>
+
+<!-- MASTER UPLOAD -->
+<div class="sec-header reveal"><span class="sec-tag">// upload any file</span><h2 class="sec-title">Upload <em>Documents</em></h2><div class="sec-rule"></div></div>
+<div class="upload-zone-full reveal" onclick="document.getElementById('masterDocUpload').click()">
+  <span class="uzf-icon">📎</span>
+  <div class="uzf-title">Drop all your files here</div>
+  <div class="uzf-sub">CV, certificates, transcripts, publication PDFs, field photos — everything in one place</div>
+  <div class="uzf-types">PDF · JPG · PNG · DOCX · All formats accepted</div>
+  <input type="file" id="masterDocUpload" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.docx,.doc" style="display:none" onchange="handleMasterDocUpload(event)"/>
+</div>
+<div class="uploaded-docs" id="uploadedDocs"></div>
+
+<!-- EDUCATION -->
+<div class="sec-header reveal" style="margin-top:4rem"><span class="sec-tag">// education</span><h2 class="sec-title">Academic <em>Background</em></h2><div class="sec-rule"></div></div>
+<div class="edu-cards">
+  <div class="edu-c reveal"><div class="edu-degree">Bachelor of Science</div><h3 class="edu-h">B.Sc. in Agriculture</h3><div class="edu-inst">Gazipur Agricultural University (Formerly BSMRAU) · Gazipur, Bangladesh</div><div style="font-family:'JetBrains Mono',monospace;font-size:.57rem;color:var(--gray2);margin-bottom:.5rem">December 2019 – March 2025</div><div class="edu-gpa">CGPA 3.73 / 4.00 · Top 12% Class Rank</div></div>
+  <div class="edu-c reveal reveal-delay-1"><div class="edu-degree">Higher Secondary Certificate</div><h3 class="edu-h">HSC — Science</h3><div class="edu-inst">Dhaka College, Dhaka, Bangladesh</div><div style="font-family:'JetBrains Mono',monospace;font-size:.57rem;color:var(--gray2);margin-bottom:.5rem">May 2017 – July 2019</div><div class="edu-gpa">GPA 5.00 / 5.00 — Perfect Score</div></div>
+</div>
+
+<!-- REFERENCES -->
+<div class="sec-header reveal"><span class="sec-tag">// references</span><h2 class="sec-title">Academic <em>References</em></h2><div class="sec-rule"></div></div>
+<div class="ref-grid">
+  <div class="ref-card reveal"><div class="ref-name">Dr. Liakat Ali</div><div class="ref-role">Associate Professor, Dept. of Genetics &amp; Plant Breeding, Gazipur Agricultural University</div><div class="ref-contact"><a href="mailto:liakat.gpb@gau.edu.bd">liakat.gpb@gau.edu.bd</a><br/>(+880) 1719 581 003</div></div>
+  <div class="ref-card reveal reveal-delay-1"><div class="ref-name">Dr. Md. Gazi Golam Mortuza</div><div class="ref-role">Soil Nutrition &amp; Water Management Specialist, Cotton Development Board, Dhaka</div><div class="ref-contact"><a href="mailto:pdeccp@cdb.gov.bd">pdeccp@cdb.gov.bd</a><br/>(+880) 1921 383 291</div></div>
+  <div class="ref-card reveal reveal-delay-2"><div class="ref-name">Apple Mahmud</div><div class="ref-role">Lecturer, Dept. of Agronomy, Gazipur Agricultural University, Gazipur</div><div class="ref-contact"><a href="mailto:apple885@gau.edu.bd">apple885@gau.edu.bd</a><br/>(+880) 1632 960 691</div></div>
+</div>
+</section>
+<footer class="footer"><div class="footer-grid"><div><div class="footer-brand-name">MD. Shafiqul Alam</div><div class="footer-brand-role">Agricultural Geneticist · GAU</div></div><div><div class="footer-col-title">Pages</div><div class="footer-links"><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a></div></div><div><div class="footer-col-title">More</div><div class="footer-links"><a href="awards.html">Awards</a><a href="tools.html">Tools</a><a href="gallery.html">Gallery</a></div></div><div><div class="footer-col-title">Contact</div><div class="footer-links"><a href="mailto:mdshafiqulalam9111@gmail.com">Email</a><a href="contact.html">Contact Page</a></div></div></div><div class="footer-bottom"><span class="footer-copy">© 2025 MD. Shafiqul Alam</span><span class="footer-status">● Seeking PhD / MSc 2025–26</span></div></footer>
+<script src="shared.js"></script>
+<script>
+function handleDocUpload(e,slotId,multi=false){
+  const files=Array.from(e.target.files);if(!files.length)return;
+  const slot=document.getElementById(slotId);
+  files.forEach(f=>{
+    const div=document.createElement('div');
+    div.style.cssText='margin-top:.6rem;font-family:JetBrains Mono,monospace;font-size:.58rem;color:var(--green);border:1px solid rgba(74,222,128,.3);padding:.3rem .7rem;display:inline-block';
+    div.textContent='✓ '+f.name.substring(0,30);
+    slot.appendChild(div);
+  });
+}
+function handleMasterDocUpload(e){
+  const files=Array.from(e.target.files);
+  const container=document.getElementById('uploadedDocs');
+  files.forEach(f=>{
+    const icon=f.type==='application/pdf'?'📄':f.type.startsWith('image/')?'🖼️':f.name.endsWith('.docx')?'📝':'📎';
+    const el=document.createElement('div');el.className='ud-item';
+    const kb=Math.round(f.size/1024);
+    el.innerHTML=\`<span class="ud-icon">\${icon}</span><div class="ud-info"><div class="ud-name" title="\${f.name}">\${f.name}</div><div class="ud-size">\${kb} KB</div></div><button class="ud-del" onclick="this.parentElement.remove()">✕</button>\`;
+    container.appendChild(el);
+  });
+}
+</script>
+</body></html>

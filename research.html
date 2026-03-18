@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Research — MD. Shafiqul Alam</title><link rel="stylesheet" href="shared.css"/>
+<style>
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);margin-bottom:4rem}
+.res-card{background:var(--black);padding:3rem 2.5rem;text-decoration:none;position:relative;overflow:hidden;transition:background .3s}
+.res-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--green);transform:scaleX(0);transition:transform .4s ease;transform-origin:left}
+.res-card:hover::after{transform:scaleX(1)}
+.res-card:hover{background:rgba(74,222,128,.025)}
+.res-status{display:inline-flex;align-items:center;gap:.4rem;font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem}
+.status-active{color:var(--green)}.status-active::before{content:'●';animation:blink 1.5s infinite}
+.status-done{color:var(--gray2)}.status-done::before{content:'◆'}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.res-title{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:.6rem;transition:color .3s}
+.res-card:hover .res-title{color:var(--green)}
+.res-org{font-size:.78rem;color:var(--green-dim);margin-bottom:.4rem}
+.res-date{font-family:'JetBrains Mono',monospace;font-size:.57rem;letter-spacing:.15em;color:var(--gray2);margin-bottom:1rem}
+.res-desc{font-size:.83rem;color:var(--gray);line-height:1.8;margin-bottom:1.2rem}
+.res-methods{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem}
+.method-tag{font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gray2);border:1px solid var(--border2);padding:.22rem .55rem}
+.res-bullets{list-style:none;padding:0}
+.res-bullets li{font-size:.82rem;color:var(--gray);padding:.28rem 0 .28rem 1.1rem;position:relative;line-height:1.6}
+.res-bullets li::before{content:'→';position:absolute;left:0;color:var(--green);font-size:.68rem}
+.res-link{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green);text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;margin-top:1rem;border-bottom:1px solid transparent;transition:border-color .2s}
+.res-link:hover{border-color:var(--green)}
+.skills-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}
+.skill-block{background:var(--black);padding:2rem;transition:background .3s}
+.skill-block:hover{background:rgba(74,222,128,.03)}
+.skill-icon-wrap{font-size:1.8rem;margin-bottom:.8rem}
+.skill-name{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:.5rem}
+.skill-items{font-size:.78rem;color:var(--gray);line-height:1.8}
+@media(max-width:900px){.res-grid{grid-template-columns:1fr}.skills-strip{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.skills-strip{grid-template-columns:1fr}}
+</style></head><body>
+<nav class="navbar"><a class="nav-brand" href="index.html"><span class="brand-initials">MSA</span><span class="brand-sep"></span><span class="brand-name">MD. Shafiqul Alam</span></a><ul class="nav-menu"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="about.html" class="nav-link">About</a></li><li><a href="research.html" class="nav-link active">Research</a></li><li><a href="projects.html" class="nav-link">Projects</a></li><li><a href="publications.html" class="nav-link">Publications</a></li><li><a href="talks.html" class="nav-link">Talks</a></li><li><a href="awards.html" class="nav-link">Awards</a></li><li><a href="tools.html" class="nav-link">Tools</a></li><li><a href="cv.html" class="nav-link">CV &amp; Docs</a></li><li><a href="gallery.html" class="nav-link">Gallery</a></li><li><a href="contact.html" class="nav-link nav-cta">Contact</a></li></ul><button class="nav-toggle" onclick="toggleMenu()"><span></span><span></span><span></span></button></nav>
+<div class="mobile-menu"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="research.html" class="nav-link">Research</a><a href="projects.html" class="nav-link">Projects</a><a href="publications.html" class="nav-link">Publications</a><a href="talks.html" class="nav-link">Talks</a><a href="awards.html" class="nav-link">Awards</a><a href="tools.html" class="nav-link">Tools</a><a href="cv.html" class="nav-link">CV &amp; Docs</a><a href="gallery.html" class="nav-link">Gallery</a><a href="contact.html" class="nav-link">Contact</a></div>
+
+<section class="page-hero"><div class="ph-tag">02 / Research</div><h1 class="ph-h1">Research<br/><em>Experience</em></h1><p class="ph-sub">Four research roles spanning maize hybrid development, stress tolerance breeding, cotton phenotyping, and 4IR technology impact analysis.</p></section>
+
+<section class="sec">
+<div class="sec-header reveal"><span class="sec-tag">// active &amp; past roles</span><h2 class="sec-title">Research <em>Positions</em></h2><div class="sec-rule"></div></div>
+<div class="res-grid">
+  <div class="res-card reveal">
+    <div class="res-status status-active">Active</div>
+    <div class="res-title">Research Assistant — 4IR Technologies &amp; Agricultural Productivity</div>
+    <div class="res-org">National Productivity Organization, Ministry of Industries, Bangladesh</div>
+    <div class="res-date">Nov 2025 – Present</div>
+    <div class="res-desc">Analyzing the adoption and impact of Fourth Industrial Revolution technologies across selected agricultural industries in Bangladesh — a national-level productivity research initiative.</div>
+    <div class="res-methods"><span class="method-tag">Large Dataset Analysis</span><span class="method-tag">Statistical Modelling</span><span class="method-tag">Policy Research</span></div>
+    <ul class="res-bullets"><li>Analysed large datasets to assess 4IR technology impact on agricultural sectors.</li><li>Strengthened statistical modelling and data handling at a national research institution.</li></ul>
+  </div>
+  <div class="res-card reveal reveal-delay-1">
+    <div class="res-status status-active">Active (since 2022)</div>
+    <div class="res-title">Research Assistant — Single-Cross Maize Hybrid Development</div>
+    <div class="res-org">Dept. of Genetics &amp; Plant Breeding, Gazipur Agricultural University</div>
+    <div class="res-date">Oct 2022 – Present</div>
+    <div class="res-desc">Led the breeding and evaluation of single-cross maize hybrids for superior yield performance across multiple agroecological environments, contributing to a peer-reviewed publication.</div>
+    <div class="res-methods"><span class="method-tag">RCBD Design</span><span class="method-tag">Diallel 6×6</span><span class="method-tag">GCA/SCA</span><span class="method-tag">G×E Analysis</span><span class="method-tag">R/SPSS</span></div>
+    <ul class="res-bullets"><li>Led multi-environment yield trials across Gazipur, Munshiganj &amp; Sherpur.</li><li>Performed 6×6 diallel analysis — estimating GCA, SCA, dominance variance &amp; heritability.</li><li>Conducted G×E interaction analysis; identified stable, high-performing lines.</li><li>Generated trait datasets suitable for genomic prediction model integration.</li><li>Contributed to peer-reviewed publication in Annals of Bangladesh Agriculture (2025).</li></ul>
+    <a href="publications.html" class="res-link">View Publication →</a>
+  </div>
+  <div class="res-card reveal">
+    <div class="res-status status-done">Completed</div>
+    <div class="res-title">Research Intern — Genetic Evaluation &amp; Phenotyping</div>
+    <div class="res-org">Cotton Development Board, Ministry of Agriculture, Bangladesh</div>
+    <div class="res-date">Dec 2024 – Mar 2025</div>
+    <div class="res-desc">Supported phenotypic characterisation and early-stage genetic evaluation of cotton experimental plots under the national cotton research programme.</div>
+    <div class="res-methods"><span class="method-tag">Phenotypic Characterisation</span><span class="method-tag">Agronomic Data</span><span class="method-tag">Field Evaluation</span></div>
+    <ul class="res-bullets"><li>Collected trait and agronomic data from cotton experimental plots.</li><li>Supported genetic evaluation and phenotypic characterisation activities.</li><li>Participated in field days, farmer evaluations, and research workshops.</li></ul>
+  </div>
+  <div class="res-card reveal reveal-delay-1">
+    <div class="res-status status-done">Completed</div>
+    <div class="res-title">Research Assistant — MAGIC-Derived Lines for Stress Tolerance</div>
+    <div class="res-org">Dept. of Genetics &amp; Plant Breeding, Gazipur Agricultural University</div>
+    <div class="res-date">Oct 2022 – Jun 2023</div>
+    <div class="res-desc">On-station and farmers' field evaluation of MAGIC population-derived promising lines for stress tolerance and yield across three agroecological zones of Bangladesh.</div>
+    <div class="res-methods"><span class="method-tag">Multi-Location Trials</span><span class="method-tag">Variance Partitioning</span><span class="method-tag">Combining Ability</span><span class="method-tag">ANOVA</span></div>
+    <ul class="res-bullets"><li>Executed multi-location field trials across Gazipur, Munshiganj, and Narayanganj.</li><li>Performed variance partitioning and combining ability analysis.</li><li>Contributed to selection of elite inbred lines for next-generation breeding.</li></ul>
+  </div>
+</div>
+
+<div class="sec-header reveal"><span class="sec-tag">// technical skills</span><h2 class="sec-title">Research <em>Skills</em></h2><div class="sec-rule"></div></div>
+<div class="skills-strip">
+  <div class="skill-block reveal"><div class="skill-icon-wrap">🧮</div><div class="skill-name">Quantitative Genetics</div><div class="skill-items">GCA / SCA estimation · Variance components · Heritability (narrow &amp; broad) · Diallel analysis (Griffing) · Combining ability · G×E modelling</div></div>
+  <div class="skill-block reveal reveal-delay-1"><div class="skill-icon-wrap">🌿</div><div class="skill-name">Field Research</div><div class="skill-items">RCBD design · Multi-location trial management · Agroecological zone trials · Precision phenotyping · Farmer-participatory evaluation</div></div>
+  <div class="skill-block reveal reveal-delay-2"><div class="skill-icon-wrap">📊</div><div class="skill-name">Data Analysis</div><div class="skill-items">R (basic) · SPSS · MS Excel · ANOVA · Regression modelling · Variance partitioning · Large dataset analysis</div></div>
+  <div class="skill-block reveal reveal-delay-3"><div class="skill-icon-wrap">🔬</div><div class="skill-name">Molecular Biology</div><div class="skill-items">DNA extraction · PCR · Gel electrophoresis · Phenotypic characterisation · Genetic evaluation · Marker-assisted work</div></div>
+</div>
+</section>
+<footer class="footer"><div class="footer-grid"><div><div class="footer-brand-name">MD. Shafiqul Alam</div><div class="footer-brand-role">Agricultural Geneticist · GAU</div></div><div><div class="footer-col-title">Pages</div><div class="footer-links"><a href="about.html">About</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a></div></div><div><div class="footer-col-title">More</div><div class="footer-links"><a href="awards.html">Awards</a><a href="tools.html">Tools</a><a href="gallery.html">Gallery</a></div></div><div><div class="footer-col-title">Contact</div><div class="footer-links"><a href="mailto:mdshafiqulalam9111@gmail.com">Email</a><a href="contact.html">Contact Page</a></div></div></div><div class="footer-bottom"><span class="footer-copy">© 2025 MD. Shafiqul Alam</span><span class="footer-status">● Seeking PhD / MSc 2025–26</span></div></footer>
+<script src="shared.js"></script></body></html>
